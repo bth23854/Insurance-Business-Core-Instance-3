@@ -1,0 +1,2 @@
+attached_assets/insurancecore-cameroun.tar_1782178175693.gz filter=lfs diff=lfs merge=lfs -text
+insurancecore-cameroun-final.zip filter=lfs diff=lfs merge=lfs -text

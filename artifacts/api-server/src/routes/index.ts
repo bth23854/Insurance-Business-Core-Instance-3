@@ -1,0 +1,48 @@
+import { Router, type IRouter } from "express";
+import healthRouter from "./health";
+import authRouter from "./auth";
+import brokersRouter from "./brokers";
+import formationsRouter from "./formations";
+import insuranceTypesRouter from "./insuranceTypes";
+import companiesRouter from "./companies";
+import podcastsRouter from "./podcasts";
+import statsRouter from "./stats";
+import forumsRouter from "./forums";
+import newslettersRouter from "./newsletters";
+import chatRouter from "./chat";
+import blogRouter from "./blog";
+import documentsRouter from "./documents";
+import usersRouter from "./users";
+import promotionsRouter from "./promotions";
+import notificationsRouter from "./notifications";
+import questionsRouter from "./questions";
+import quotesRouter from "./quotes";
+import subscriptionsRouter from "./subscriptions";
+import promotionSubscriptionsRouter from "./promotion-subscriptions";
+import messagingRouter from "./messaging";
+
+const router: IRouter = Router();
+
+router.use(healthRouter);
+router.use("/auth", authRouter);
+router.use("/brokers", brokersRouter);
+router.use("/formations", formationsRouter);
+router.use("/insurance-types", insuranceTypesRouter);
+router.use("/companies", companiesRouter);
+router.use("/podcasts", podcastsRouter);
+router.use("/stats", statsRouter);
+router.use("/forums", forumsRouter);
+router.use("/newsletters", newslettersRouter);
+router.use("/chat", chatRouter);
+router.use("/blog", blogRouter);
+router.use("/documents", documentsRouter);
+router.use("/users", usersRouter);
+router.use("/promotions", promotionsRouter);
+router.use("/notifications", notificationsRouter);
+router.use("/questions", questionsRouter);
+router.use("/quotes", quotesRouter);
+router.use("/subscriptions", subscriptionsRouter);
+router.use("/promotion-subscriptions", promotionSubscriptionsRouter);
+router.use("/messaging", messagingRouter);
+
+export default router;
